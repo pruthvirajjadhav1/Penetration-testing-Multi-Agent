@@ -1,0 +1,6 @@
+# Public pentest sandbox targets (scanning explicitly allowed)
+# Use: python3 run_pentest.py --targets-file targets.demo.txt --company "Demo" --contact demo@test.local
+# Or:  python3 run_pentest.py --demo
+
+scanme.nmap.org
+testphp.vulnweb.com

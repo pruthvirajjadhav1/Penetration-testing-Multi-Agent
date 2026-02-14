@@ -1,0 +1,3 @@
+# One target per line. Lines starting with # are ignored.
+# example.com
+# 192.168.1.100

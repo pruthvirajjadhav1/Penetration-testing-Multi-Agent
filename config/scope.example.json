@@ -1,0 +1,7 @@
+{
+  "targets": ["example.com", "192.168.1.100"],
+  "allowed_ports": null,
+  "company_name": "Acme Corp",
+  "contact_email": "security@acme.com",
+  "authorization_notes": "Authorized via engagement letter #2024-001 dated 2024-01-15"
+}
